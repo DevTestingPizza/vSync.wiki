@@ -23,7 +23,7 @@ Most commands are accessible from both the server and the client, some are clien
 |`/night`|Sets time to 23:00.|`/night`|**No**|
 
 
-\* __Is the command available in the server console/rcon client?__
+\* _Is the command available in the server console/rcon client?_
 
 
 ------
