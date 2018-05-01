@@ -1,7 +1,7 @@
 # Installation
 
 1. Download the latest release by going to the `<> Code` tab at the top of this repository page, then click `🔖 releases` and download the latest version.
-2. Extract the zip file and open up the "vSync-<version>" folder.
+2. Extract the zip file and open up the `vSync-<version>` folder.
 3. You should now see a "vSync" folder and some other files. Ignore the other files, and copy the "vSync" folder into your `/resources/` folder of your server.
 4. Add `start vSync` somewhere in your `server.cfg` file and restart your server.
 
